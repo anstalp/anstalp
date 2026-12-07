@@ -1,18 +1,19 @@
 # Hi, I'm Anastasios Alpanidis
 
-Applied Informatics student, focused on Java backend development, REST APIs, PostgreSQL, Docker, and Spring Boot.
+Applied Informatics student, focused on Java Spring Boot backend development and REST APIs
 
 ## Focus Areas
 - Backend engineering with Java and Spring Boot
 - REST APIs, authentication, and database-driven systems
-- Scalable and reliable backend projects
 
 ## Tech Stack
-Java • Spring Boot • PostgreSQL • Docker • REST APIs • JWT • OAuth2 • Redis • Git • Postman
+Java • Spring Boot • PostgreSQL • Docker • REST APIs • JWT • OAuth2 • Git • Postman
 
 ## Featured Projects
 - **MiniLink** — AI-powered URL shortener with human-readable aliases, built with Spring Boot and Gemini API.
-- **Event Booking System** — In progress, backend booking platform with authentication, persistence, caching, and payment-related workflows.
+- **Event Booking System** — In progress, event booking platform for limited-capacity events, designed to handle user roles, reservation flows, and
+core booking rules in a realistic application setting.
+
 
 ## Contact
 - GitHub: github.com/anstalp
